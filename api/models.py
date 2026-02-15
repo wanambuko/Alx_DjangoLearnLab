@@ -1,5 +1,6 @@
 from django.db import models
 
+<<<<<<< HEAD
 # Author model stores information about book authors
 class Author(models.Model):
     # Stores the author's name
@@ -27,3 +28,6 @@ class Book(models.Model):
 
     def __str__(self):
         return self.title
+=======
+# Create your models here.
+>>>>>>> eef5d52dc6d156862ce5c9058ea45a63f8e66171

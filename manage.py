@@ -6,7 +6,11 @@ import sys
 
 def main():
     """Run administrative tasks."""
+<<<<<<< HEAD
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'advanced_api_project.settings')
+=======
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'api_project.settings')
+>>>>>>> eef5d52dc6d156862ce5c9058ea45a63f8e66171
     try:
         from django.core.management import execute_from_command_line
     except ImportError as exc:
